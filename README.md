@@ -1,36 +1,137 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AI Resume Screener
+
+An AI-powered hiring assistant that parses resumes, matches candidates to job requirements, ranks applicants, and generates tailored interview questions — all powered by Google Gemini 2.5 Flash.
+
+## Features
+
+- **Resume Parsing** — Upload PDF resumes and get AI-extracted skills, experience, education, and contact information
+- **Skill Matching** — AI compares candidate profiles against job requirements with a 0-100 match score and gap analysis
+- **Candidate Ranking** — Rank all applicants for a position with AI-generated reasoning
+- **Interview Questions** — Generate tailored technical, behavioral, and gap-probing questions per candidate
+- **Side-by-Side Comparison** — Compare 2-3 candidates with AI-driven criteria analysis and recommendation
+- **Pipeline Management** — Drag-and-drop Kanban board to move candidates through hiring stages
+- **CSV Export** — Export candidate data for external use
+- **Dark Mode** — Full light/dark theme support
+
+## Tech Stack
+
+- **Framework:** Next.js 16 (App Router, React 19)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS v4.1 + shadcn/ui
+- **AI:** Google Gemini 2.5 Flash via @google/genai SDK
+- **Validation:** Zod + zod-to-json-schema for structured AI output
+- **Charts:** Recharts
+- **PDF Parsing:** pdf-parse (server-side)
+- **File Upload:** react-dropzone
+- **Drag & Drop:** @hello-pangea/dnd
+- **Theming:** next-themes
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js 18+
+- Google Gemini API key
+
+### Installation
+
+```bash
+git clone <repo-url>
+cd ai-resume-screener
+npm install
+```
+
+### Environment Setup
+
+```bash
+cp .env.example .env
+```
+
+Edit `.env` and add your Gemini API key:
+
+```
+GEMINI_API_KEY=your_gemini_api_key_here
+```
+
+### Development
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+ai-resume-screener/
+├── app/
+│   ├── page.tsx                    # Landing page
+│   ├── layout.tsx                  # Root layout with nav and demo banner
+│   ├── dashboard/page.tsx          # Stats and charts overview
+│   ├── jobs/
+│   │   ├── page.tsx                # Job listing
+│   │   ├── new/page.tsx            # Create job posting
+│   │   └── [id]/
+│   │       ├── page.tsx            # Job detail with candidates
+│   │       └── upload/page.tsx     # Resume upload
+│   ├── candidates/[id]/page.tsx    # Candidate detail + match analysis
+│   ├── compare/page.tsx            # Side-by-side comparison
+│   └── api/
+│       ├── parse-resume/route.ts   # PDF text extraction + AI parsing
+│       ├── match/route.ts          # Skill matching
+│       ├── rank/route.ts           # Candidate ranking
+│       ├── interview-questions/route.ts  # Question generation
+│       └── compare/route.ts        # Candidate comparison
+├── components/
+│   ├── ui/                         # shadcn/ui components
+│   ├── navbar.tsx                  # Navigation bar
+│   ├── job-form.tsx                # Job creation form
+│   ├── candidate-table.tsx         # Sortable candidate table
+│   ├── candidate-pipeline.tsx      # Drag-and-drop Kanban
+│   ├── candidate-compare.tsx       # Comparison display
+│   ├── match-analysis.tsx          # Match score visualization
+│   ├── interview-questions.tsx     # Question cards
+│   ├── resume-uploader.tsx         # PDF upload dropzone
+│   └── theme-toggle.tsx            # Dark mode toggle
+├── lib/
+│   ├── gemini.ts                   # Gemini client singleton
+│   ├── types.ts                    # TypeScript interfaces
+│   ├── schemas.ts                  # Zod schemas for AI output
+│   ├── hiring-store.tsx            # React Context store
+│   ├── export.ts                   # CSV export utility
+│   └── utils.ts                    # Shared utilities
+└── data/seed/                      # Static seed data (3 jobs, 15 candidates)
+```
 
-## Learn More
+## Demo Data
 
-To learn more about Next.js, take a look at the following resources:
+The app ships with seed data for an impressive first load:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **3 Job Postings:** Senior Frontend Engineer, Backend Engineer, Product Manager
+- **15 Candidates:** 5 per job with varied match scores (35-95), realistic experience
+- **Pre-generated Interview Questions** for top candidates
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## AI Endpoints
 
-## Deploy on Vercel
+| Endpoint | Purpose |
+|----------|---------|
+| `POST /api/parse-resume` | Extract structured data from PDF resumes |
+| `POST /api/match` | Score candidate-job fit (0-100) with gap analysis |
+| `POST /api/rank` | Rank all candidates for a job with reasoning |
+| `POST /api/interview-questions` | Generate 8-10 tailored interview questions |
+| `POST /api/compare` | Compare 2-3 candidates with criteria table |
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Deployment
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Deploy to Vercel:
+
+```bash
+vercel
+```
+
+Set the `GEMINI_API_KEY` environment variable in your Vercel project settings.
+
+## Note
+
+This is a demo application. All data is processed in-memory and resets when you leave the page. No data is stored or persisted.

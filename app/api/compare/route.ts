@@ -38,7 +38,7 @@ Provide:
       contents: prompt,
       config: {
         responseMimeType: "application/json",
-        responseJsonSchema: zodToJsonSchema(comparisonSchema),
+        responseJsonSchema: zodToJsonSchema(comparisonSchema as any),
       },
     });
 

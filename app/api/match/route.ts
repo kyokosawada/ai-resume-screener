@@ -39,7 +39,7 @@ Provide:
       contents: prompt,
       config: {
         responseMimeType: "application/json",
-        responseJsonSchema: zodToJsonSchema(matchResultSchema),
+        responseJsonSchema: zodToJsonSchema(matchResultSchema as any),
       },
     });
 

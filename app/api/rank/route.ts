@@ -35,7 +35,7 @@ Rank all candidates from best fit (rank 1) to worst fit. Provide clear reasoning
       contents: prompt,
       config: {
         responseMimeType: "application/json",
-        responseJsonSchema: zodToJsonSchema(rankingSchema),
+        responseJsonSchema: zodToJsonSchema(rankingSchema as any),
       },
     });
 

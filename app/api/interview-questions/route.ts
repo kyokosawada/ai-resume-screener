@@ -39,7 +39,7 @@ Each question should include the reasoning for why it was chosen based on this s
       contents: prompt,
       config: {
         responseMimeType: "application/json",
-        responseJsonSchema: zodToJsonSchema(interviewQuestionsSchema),
+        responseJsonSchema: zodToJsonSchema(interviewQuestionsSchema as any),
       },
     });
 
