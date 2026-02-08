@@ -4,9 +4,11 @@ import { use } from "react";
 import Link from "next/link";
 import { useHiring } from "@/lib/hiring-store";
 import { CandidateTable } from "@/components/candidate-table";
+import { CandidatePipeline } from "@/components/candidate-pipeline";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Upload } from "lucide-react";
 
 export default function JobDetailPage({ params }: { params: Promise<{ id: string }> }) {
@@ -76,16 +78,27 @@ export default function JobDetailPage({ params }: { params: Promise<{ id: string
         </Card>
       </div>
 
-      <Card>
-        <CardHeader>
-          <CardTitle className="text-base">
-            Candidates ({candidates.length})
-          </CardTitle>
-        </CardHeader>
-        <CardContent>
-          <CandidateTable candidates={candidates} />
-        </CardContent>
-      </Card>
+      <Tabs defaultValue="table">
+        <TabsList>
+          <TabsTrigger value="table">Table View</TabsTrigger>
+          <TabsTrigger value="pipeline">Pipeline View</TabsTrigger>
+        </TabsList>
+        <TabsContent value="table">
+          <Card>
+            <CardHeader>
+              <CardTitle className="text-base">
+                Candidates ({candidates.length})
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <CandidateTable candidates={candidates} />
+            </CardContent>
+          </Card>
+        </TabsContent>
+        <TabsContent value="pipeline">
+          <CandidatePipeline jobId={job.id} />
+        </TabsContent>
+      </Tabs>
     </div>
   );
 }
