@@ -1,0 +1,595 @@
+[
+  {
+    "id": "cand-1",
+    "jobId": "job-1",
+    "name": "Alice Chen",
+    "email": "alice.chen@email.com",
+    "phone": "+1-555-0101",
+    "resumeText": "Senior Frontend Engineer with 6 years of experience building complex React applications...",
+    "parsedData": {
+      "name": "Alice Chen",
+      "email": "alice.chen@email.com",
+      "phone": "+1-555-0101",
+      "skills": ["React", "TypeScript", "Next.js", "Tailwind CSS", "GraphQL", "Jest", "Cypress", "Figma", "Git", "Performance Optimization"],
+      "experience": [
+        {
+          "title": "Senior Frontend Engineer",
+          "company": "TechCorp Inc.",
+          "duration": "2023 - Present",
+          "description": "Led frontend architecture for a SaaS dashboard serving 50K+ users. Migrated legacy jQuery codebase to React/TypeScript, reducing bundle size by 40%."
+        },
+        {
+          "title": "Frontend Developer",
+          "company": "StartupXYZ",
+          "duration": "2020 - 2023",
+          "description": "Built responsive web applications using React and Next.js. Implemented design system used across 12 product teams."
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S. Computer Science",
+          "institution": "UC Berkeley",
+          "year": "2020"
+        }
+      ],
+      "summary": "Experienced frontend engineer specializing in React ecosystems, performance optimization, and design systems. Proven track record of leading frontend architecture decisions at scale."
+    },
+    "matchScore": 92,
+    "matchAnalysis": "Excellent match. Alice has deep React/TypeScript/Next.js expertise plus performance optimization experience. Her design system work and GraphQL knowledge cover nice-to-haves. Strong cultural fit for a senior role.",
+    "stage": "interview",
+    "createdAt": "2026-01-28T09:00:00Z"
+  },
+  {
+    "id": "cand-2",
+    "jobId": "job-1",
+    "name": "Brian Martinez",
+    "email": "brian.m@email.com",
+    "phone": "+1-555-0102",
+    "resumeText": "Full-stack developer with 4 years of experience, focused on frontend technologies...",
+    "parsedData": {
+      "name": "Brian Martinez",
+      "email": "brian.m@email.com",
+      "phone": "+1-555-0102",
+      "skills": ["React", "JavaScript", "CSS", "HTML", "Node.js", "MongoDB", "Git", "REST APIs"],
+      "experience": [
+        {
+          "title": "Full-Stack Developer",
+          "company": "WebAgency Co.",
+          "duration": "2022 - Present",
+          "description": "Built client-facing web applications using React and Node.js. Managed deployments and CI/CD pipelines for 8 client projects."
+        },
+        {
+          "title": "Junior Developer",
+          "company": "CodeShop",
+          "duration": "2021 - 2022",
+          "description": "Developed responsive websites and contributed to internal React component library."
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S. Information Technology",
+          "institution": "Arizona State University",
+          "year": "2021"
+        }
+      ],
+      "summary": "Full-stack developer with solid React fundamentals and growing frontend expertise. Eager to specialize in frontend engineering."
+    },
+    "matchScore": 65,
+    "matchAnalysis": "Moderate match. Brian has React experience and REST API knowledge but lacks TypeScript, Next.js, and testing expertise. His CI/CD experience is a plus. Would need mentoring to reach senior level.",
+    "stage": "screening",
+    "createdAt": "2026-01-29T11:00:00Z"
+  },
+  {
+    "id": "cand-3",
+    "jobId": "job-1",
+    "name": "Catherine Park",
+    "email": "cpark@email.com",
+    "phone": "+1-555-0103",
+    "resumeText": "Frontend engineer with 5 years of experience in React and Angular...",
+    "parsedData": {
+      "name": "Catherine Park",
+      "email": "cpark@email.com",
+      "phone": "+1-555-0103",
+      "skills": ["React", "Angular", "TypeScript", "SCSS", "Jest", "Storybook", "Git", "Accessibility", "REST APIs", "Webpack"],
+      "experience": [
+        {
+          "title": "Frontend Engineer",
+          "company": "FinTech Solutions",
+          "duration": "2022 - Present",
+          "description": "Developed accessible, WCAG-compliant financial dashboards using React and TypeScript. Led accessibility audit initiative."
+        },
+        {
+          "title": "UI Developer",
+          "company": "DesignFirst Agency",
+          "duration": "2020 - 2022",
+          "description": "Built pixel-perfect UIs from Figma designs. Created reusable component library in Angular and later React."
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.A. Digital Media",
+          "institution": "NYU",
+          "year": "2020"
+        }
+      ],
+      "summary": "Detail-oriented frontend engineer with strong accessibility expertise and experience across React and Angular. Passionate about creating inclusive user experiences."
+    },
+    "matchScore": 78,
+    "matchAnalysis": "Good match. Catherine has strong React, TypeScript, and testing skills plus excellent accessibility knowledge (nice-to-have). Missing Next.js and Tailwind experience, but her component library work shows adaptability.",
+    "stage": "screening",
+    "createdAt": "2026-01-30T14:00:00Z"
+  },
+  {
+    "id": "cand-4",
+    "jobId": "job-1",
+    "name": "David Kim",
+    "email": "dkim@email.com",
+    "phone": null,
+    "resumeText": "React developer with 2 years of bootcamp and professional experience...",
+    "parsedData": {
+      "name": "David Kim",
+      "email": "dkim@email.com",
+      "phone": null,
+      "skills": ["React", "JavaScript", "HTML", "CSS", "Git", "Figma"],
+      "experience": [
+        {
+          "title": "Junior Frontend Developer",
+          "company": "LocalBiz Apps",
+          "duration": "2024 - Present",
+          "description": "Built small business websites and landing pages using React. Collaborated with designers on responsive layouts."
+        }
+      ],
+      "education": [
+        {
+          "degree": "Full-Stack Web Development Certificate",
+          "institution": "General Assembly",
+          "year": "2024"
+        }
+      ],
+      "summary": "Early-career React developer with bootcamp training and 2 years of professional experience building websites for small businesses."
+    },
+    "matchScore": 38,
+    "matchAnalysis": "Weak match for a senior role. David has basic React skills but lacks TypeScript, Next.js, testing, and performance optimization experience. Only 2 years of experience is insufficient for a senior position.",
+    "stage": "applied",
+    "createdAt": "2026-02-01T08:00:00Z"
+  },
+  {
+    "id": "cand-5",
+    "jobId": "job-1",
+    "name": "Elena Volkov",
+    "email": "elena.v@email.com",
+    "phone": "+1-555-0105",
+    "resumeText": "Staff Frontend Engineer with 8 years building enterprise React applications...",
+    "parsedData": {
+      "name": "Elena Volkov",
+      "email": "elena.v@email.com",
+      "phone": "+1-555-0105",
+      "skills": ["React", "TypeScript", "Next.js", "Tailwind CSS", "GraphQL", "Playwright", "Jest", "Design Systems", "Performance Optimization", "CI/CD", "Git", "Accessibility"],
+      "experience": [
+        {
+          "title": "Staff Frontend Engineer",
+          "company": "Enterprise Cloud Inc.",
+          "duration": "2021 - Present",
+          "description": "Architected frontend platform serving 200K+ daily users. Built company-wide design system adopted by 30+ teams. Reduced Largest Contentful Paint by 60%."
+        },
+        {
+          "title": "Senior Frontend Engineer",
+          "company": "DataViz Startup",
+          "duration": "2018 - 2021",
+          "description": "Led frontend team of 5 engineers building real-time data visualization dashboards with React, D3.js, and WebSockets."
+        }
+      ],
+      "education": [
+        {
+          "degree": "M.S. Computer Science",
+          "institution": "Stanford University",
+          "year": "2018"
+        }
+      ],
+      "summary": "Staff-level frontend engineer with deep expertise in React, TypeScript, and performance engineering. Experienced in building and scaling design systems across large organizations."
+    },
+    "matchScore": 95,
+    "matchAnalysis": "Outstanding match. Elena exceeds all requirements with 8 years of experience, staff-level expertise in React/TypeScript/Next.js, and proven performance optimization at scale. Covers all nice-to-haves. Top candidate.",
+    "stage": "interview",
+    "createdAt": "2026-01-27T16:00:00Z"
+  },
+  {
+    "id": "cand-6",
+    "jobId": "job-2",
+    "name": "Frank Osei",
+    "email": "frank.o@email.com",
+    "phone": "+1-555-0201",
+    "resumeText": "Backend engineer with 5 years of experience in distributed systems...",
+    "parsedData": {
+      "name": "Frank Osei",
+      "email": "frank.o@email.com",
+      "phone": "+1-555-0201",
+      "skills": ["Node.js", "Python", "PostgreSQL", "Docker", "AWS", "Kubernetes", "Redis", "Kafka", "REST APIs", "Git", "Terraform"],
+      "experience": [
+        {
+          "title": "Backend Engineer",
+          "company": "CloudScale Systems",
+          "duration": "2022 - Present",
+          "description": "Designed and maintained microservices handling 10K+ requests/second. Implemented event-driven architecture using Kafka and Redis."
+        },
+        {
+          "title": "Software Engineer",
+          "company": "DataPipeline Co.",
+          "duration": "2020 - 2022",
+          "description": "Built ETL pipelines and REST APIs using Python and PostgreSQL. Managed AWS infrastructure with Terraform."
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S. Computer Engineering",
+          "institution": "Georgia Tech",
+          "year": "2020"
+        }
+      ],
+      "summary": "Backend engineer experienced in building high-throughput distributed systems with Node.js and Python on AWS. Strong infrastructure and DevOps skills."
+    },
+    "matchScore": 93,
+    "matchAnalysis": "Excellent match. Frank covers all core requirements and most nice-to-haves including Kubernetes, Redis, Kafka, and Terraform. Proven experience with high-scale microservices. Top candidate for this role.",
+    "stage": "interview",
+    "createdAt": "2026-01-28T10:00:00Z"
+  },
+  {
+    "id": "cand-7",
+    "jobId": "job-2",
+    "name": "Grace Liu",
+    "email": "grace.liu@email.com",
+    "phone": "+1-555-0202",
+    "resumeText": "Python backend developer with focus on data engineering...",
+    "parsedData": {
+      "name": "Grace Liu",
+      "email": "grace.liu@email.com",
+      "phone": "+1-555-0202",
+      "skills": ["Python", "Django", "PostgreSQL", "SQL", "Docker", "GCP", "BigQuery", "Airflow", "REST APIs", "Git"],
+      "experience": [
+        {
+          "title": "Data Engineer",
+          "company": "AnalyticsCo",
+          "duration": "2023 - Present",
+          "description": "Built data pipelines using Python, Airflow, and BigQuery on GCP. Designed REST APIs for internal analytics tools."
+        },
+        {
+          "title": "Backend Developer",
+          "company": "SmallSaaS Inc.",
+          "duration": "2021 - 2023",
+          "description": "Developed Django REST APIs and managed PostgreSQL databases. Containerized services with Docker."
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S. Data Science",
+          "institution": "University of Michigan",
+          "year": "2021"
+        }
+      ],
+      "summary": "Python-focused backend developer with strong data engineering skills. Experienced with GCP, data pipelines, and SQL-heavy workloads."
+    },
+    "matchScore": 75,
+    "matchAnalysis": "Good match. Grace has strong Python, PostgreSQL, Docker, and GCP skills. Missing Node.js and explicit microservices architecture experience. Her data engineering background is valuable but not perfectly aligned.",
+    "stage": "screening",
+    "createdAt": "2026-01-30T09:00:00Z"
+  },
+  {
+    "id": "cand-8",
+    "jobId": "job-2",
+    "name": "Hassan Ali",
+    "email": "hali@email.com",
+    "phone": "+1-555-0203",
+    "resumeText": "Full-stack developer with 3 years experience, primarily frontend...",
+    "parsedData": {
+      "name": "Hassan Ali",
+      "email": "hali@email.com",
+      "phone": "+1-555-0203",
+      "skills": ["JavaScript", "Node.js", "Express", "MongoDB", "React", "HTML", "CSS", "Git"],
+      "experience": [
+        {
+          "title": "Full-Stack Developer",
+          "company": "FreelanceWork",
+          "duration": "2023 - Present",
+          "description": "Built web applications for clients using MERN stack. Managed hosting and deployments on DigitalOcean."
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S. Computer Science",
+          "institution": "University of Texas at Austin",
+          "year": "2023"
+        }
+      ],
+      "summary": "Full-stack JavaScript developer with MERN stack experience. Primarily freelance background with diverse client projects."
+    },
+    "matchScore": 45,
+    "matchAnalysis": "Below average match. Hassan has Node.js basics but lacks PostgreSQL, Docker, cloud platform, and microservices experience. No Python skills. Freelance background doesn't demonstrate team-scale backend work.",
+    "stage": "applied",
+    "createdAt": "2026-02-01T15:00:00Z"
+  },
+  {
+    "id": "cand-9",
+    "jobId": "job-2",
+    "name": "Irene Santos",
+    "email": "irene.s@email.com",
+    "phone": "+1-555-0204",
+    "resumeText": "Senior backend engineer specializing in Node.js microservices...",
+    "parsedData": {
+      "name": "Irene Santos",
+      "email": "irene.s@email.com",
+      "phone": "+1-555-0204",
+      "skills": ["Node.js", "TypeScript", "PostgreSQL", "Docker", "AWS", "Microservices", "REST APIs", "gRPC", "Redis", "SQL", "Git", "CI/CD"],
+      "experience": [
+        {
+          "title": "Senior Backend Engineer",
+          "company": "PaymentTech",
+          "duration": "2021 - Present",
+          "description": "Architected payment processing microservices handling $2M+ daily transactions. Implemented gRPC service mesh and Redis caching layer."
+        },
+        {
+          "title": "Backend Developer",
+          "company": "E-Commerce Platform",
+          "duration": "2019 - 2021",
+          "description": "Built order management and inventory APIs using Node.js and PostgreSQL. Designed event-driven workflows with AWS SQS."
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S. Software Engineering",
+          "institution": "Purdue University",
+          "year": "2019"
+        }
+      ],
+      "summary": "Senior backend engineer with deep Node.js and microservices expertise. Proven experience with payment systems, high-reliability services, and distributed architectures."
+    },
+    "matchScore": 88,
+    "matchAnalysis": "Strong match. Irene excels in Node.js, PostgreSQL, Docker, AWS, and microservices architecture. Has gRPC and Redis nice-to-haves. Missing Python but her Node.js depth compensates. Very strong candidate.",
+    "stage": "interview",
+    "createdAt": "2026-01-29T13:00:00Z"
+  },
+  {
+    "id": "cand-10",
+    "jobId": "job-2",
+    "name": "James Okonkwo",
+    "email": "james.ok@email.com",
+    "phone": null,
+    "resumeText": "DevOps engineer transitioning to backend development...",
+    "parsedData": {
+      "name": "James Okonkwo",
+      "email": "james.ok@email.com",
+      "phone": null,
+      "skills": ["Python", "Bash", "Docker", "Kubernetes", "Terraform", "AWS", "Jenkins", "PostgreSQL", "Linux", "Git"],
+      "experience": [
+        {
+          "title": "DevOps Engineer",
+          "company": "InfraCloud Ltd.",
+          "duration": "2021 - Present",
+          "description": "Managed Kubernetes clusters and CI/CD pipelines for 15+ microservices. Automated infrastructure provisioning with Terraform on AWS."
+        },
+        {
+          "title": "Systems Administrator",
+          "company": "HostingCorp",
+          "duration": "2019 - 2021",
+          "description": "Maintained Linux servers and PostgreSQL databases. Wrote Python scripts for monitoring and automation."
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S. Information Systems",
+          "institution": "University of Lagos",
+          "year": "2019"
+        }
+      ],
+      "summary": "DevOps engineer with strong infrastructure skills looking to transition into backend development. Deep Kubernetes, Terraform, and AWS expertise."
+    },
+    "matchScore": 60,
+    "matchAnalysis": "Moderate match. James has excellent infrastructure skills (Docker, K8s, Terraform, AWS) and Python basics, but limited application-level backend development experience. Missing Node.js and REST API design skills. Strong DevOps nice-to-haves partially compensate.",
+    "stage": "applied",
+    "createdAt": "2026-02-02T10:00:00Z"
+  },
+  {
+    "id": "cand-11",
+    "jobId": "job-3",
+    "name": "Karen Whitfield",
+    "email": "karen.w@email.com",
+    "phone": "+1-555-0301",
+    "resumeText": "Senior Product Manager with 7 years of B2B SaaS experience...",
+    "parsedData": {
+      "name": "Karen Whitfield",
+      "email": "karen.w@email.com",
+      "phone": "+1-555-0301",
+      "skills": ["Product Strategy", "User Research", "Data Analysis", "Agile/Scrum", "Roadmap Planning", "Stakeholder Management", "A/B Testing", "SQL", "Figma", "PRD Writing"],
+      "experience": [
+        {
+          "title": "Senior Product Manager",
+          "company": "SaaS Enterprise Co.",
+          "duration": "2022 - Present",
+          "description": "Led product strategy for a $15M ARR B2B platform. Drove 30% increase in user retention through data-driven feature prioritization and A/B testing."
+        },
+        {
+          "title": "Product Manager",
+          "company": "GrowthStartup",
+          "duration": "2019 - 2022",
+          "description": "Owned product roadmap for core features. Conducted 100+ user interviews and translated insights into PRDs adopted by engineering teams."
+        }
+      ],
+      "education": [
+        {
+          "degree": "MBA",
+          "institution": "Wharton School, UPenn",
+          "year": "2019"
+        },
+        {
+          "degree": "B.S. Economics",
+          "institution": "University of Chicago",
+          "year": "2016"
+        }
+      ],
+      "summary": "Data-driven Senior Product Manager with deep B2B SaaS experience. Expert in user research, A/B testing, and cross-functional collaboration. MBA from Wharton."
+    },
+    "matchScore": 95,
+    "matchAnalysis": "Outstanding match. Karen covers every core requirement and most nice-to-haves including SQL, Figma, and B2B SaaS experience. Her track record of driving retention and data-informed decisions is exactly what the role needs.",
+    "stage": "offer",
+    "createdAt": "2026-01-26T08:00:00Z"
+  },
+  {
+    "id": "cand-12",
+    "jobId": "job-3",
+    "name": "Leo Tanaka",
+    "email": "leo.t@email.com",
+    "phone": "+1-555-0302",
+    "resumeText": "Product manager with 3 years experience in consumer mobile apps...",
+    "parsedData": {
+      "name": "Leo Tanaka",
+      "email": "leo.t@email.com",
+      "phone": "+1-555-0302",
+      "skills": ["Product Strategy", "User Research", "Agile/Scrum", "Roadmap Planning", "A/B Testing", "Mobile Product Management", "Analytics"],
+      "experience": [
+        {
+          "title": "Product Manager",
+          "company": "MobileApp Inc.",
+          "duration": "2023 - Present",
+          "description": "Managed product roadmap for a consumer fitness app with 500K+ downloads. Launched 3 major features using lean methodology."
+        },
+        {
+          "title": "Associate Product Manager",
+          "company": "TechGiant Corp.",
+          "duration": "2022 - 2023",
+          "description": "Supported senior PM in defining requirements and running sprint ceremonies. Analyzed user behavior data to inform feature decisions."
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.S. Computer Science",
+          "institution": "UCLA",
+          "year": "2022"
+        }
+      ],
+      "summary": "Early-career product manager with consumer mobile experience and a technical background. Strong in user research and agile methodologies."
+    },
+    "matchScore": 62,
+    "matchAnalysis": "Moderate match. Leo has core PM skills and a technical background but lacks B2B SaaS experience, stakeholder management depth, and PRD writing expertise. Consumer mobile focus doesn't directly translate to B2B.",
+    "stage": "screening",
+    "createdAt": "2026-01-31T11:00:00Z"
+  },
+  {
+    "id": "cand-13",
+    "jobId": "job-3",
+    "name": "Maya Johansson",
+    "email": "maya.j@email.com",
+    "phone": "+1-555-0303",
+    "resumeText": "Product manager with B2B experience and strong data skills...",
+    "parsedData": {
+      "name": "Maya Johansson",
+      "email": "maya.j@email.com",
+      "phone": "+1-555-0303",
+      "skills": ["Product Strategy", "Data Analysis", "SQL", "Agile/Scrum", "Stakeholder Management", "Roadmap Planning", "PRD Writing", "Growth Metrics", "User Research"],
+      "experience": [
+        {
+          "title": "Product Manager",
+          "company": "B2B Analytics Platform",
+          "duration": "2021 - Present",
+          "description": "Led product development for a B2B analytics tool. Increased MRR by 25% through strategic feature launches. Wrote detailed PRDs and managed a backlog of 200+ items."
+        },
+        {
+          "title": "Business Analyst",
+          "company": "Consulting Group",
+          "duration": "2019 - 2021",
+          "description": "Analyzed business requirements and translated them into product specifications. Built SQL dashboards for client stakeholders."
+        }
+      ],
+      "education": [
+        {
+          "degree": "M.S. Business Analytics",
+          "institution": "MIT Sloan",
+          "year": "2019"
+        }
+      ],
+      "summary": "Analytically strong Product Manager with B2B SaaS and growth experience. Expert in SQL, data-driven decision making, and stakeholder communication."
+    },
+    "matchScore": 85,
+    "matchAnalysis": "Strong match. Maya has solid B2B SaaS experience, strong data analysis and SQL skills, and PRD writing expertise. Missing A/B testing and Figma experience but her growth metrics knowledge compensates well.",
+    "stage": "interview",
+    "createdAt": "2026-01-29T15:00:00Z"
+  },
+  {
+    "id": "cand-14",
+    "jobId": "job-3",
+    "name": "Nathan Brooks",
+    "email": "nbrooks@email.com",
+    "phone": "+1-555-0304",
+    "resumeText": "Marketing manager looking to transition into product management...",
+    "parsedData": {
+      "name": "Nathan Brooks",
+      "email": "nbrooks@email.com",
+      "phone": "+1-555-0304",
+      "skills": ["Marketing Strategy", "Data Analysis", "A/B Testing", "User Research", "Google Analytics", "Content Strategy"],
+      "experience": [
+        {
+          "title": "Marketing Manager",
+          "company": "Digital Agency",
+          "duration": "2020 - Present",
+          "description": "Led marketing campaigns and A/B tested landing pages. Analyzed user behavior and conversion funnels using Google Analytics."
+        }
+      ],
+      "education": [
+        {
+          "degree": "B.A. Marketing",
+          "institution": "Boston University",
+          "year": "2020"
+        }
+      ],
+      "summary": "Marketing professional seeking to transition to product management. Strong in user research, A/B testing, and data analysis from a marketing perspective."
+    },
+    "matchScore": 35,
+    "matchAnalysis": "Weak match. Nathan has some transferable skills (A/B testing, user research, data analysis) but no direct PM experience. Missing product strategy, roadmap planning, Agile/Scrum, PRD writing, and stakeholder management. Career transition candidate.",
+    "stage": "applied",
+    "createdAt": "2026-02-03T10:00:00Z"
+  },
+  {
+    "id": "cand-15",
+    "jobId": "job-3",
+    "name": "Olivia Ramirez",
+    "email": "olivia.r@email.com",
+    "phone": "+1-555-0305",
+    "resumeText": "Senior Product Manager with enterprise B2B SaaS and technical background...",
+    "parsedData": {
+      "name": "Olivia Ramirez",
+      "email": "olivia.r@email.com",
+      "phone": "+1-555-0305",
+      "skills": ["Product Strategy", "User Research", "Data Analysis", "Agile/Scrum", "Roadmap Planning", "Stakeholder Management", "A/B Testing", "PRD Writing", "SQL", "Figma", "Technical Background"],
+      "experience": [
+        {
+          "title": "Senior Product Manager",
+          "company": "Enterprise SaaS Corp.",
+          "duration": "2020 - Present",
+          "description": "Led a team of 3 PMs managing a $40M ARR enterprise platform. Defined product vision and drove cross-functional alignment across engineering, design, and sales teams of 50+."
+        },
+        {
+          "title": "Product Manager",
+          "company": "Developer Tools Startup",
+          "duration": "2018 - 2020",
+          "description": "Launched developer API product from 0 to 10K users. Conducted market research and competitive analysis to inform pricing strategy."
+        },
+        {
+          "title": "Software Engineer",
+          "company": "TechCo",
+          "duration": "2015 - 2018",
+          "description": "Built backend services in Java and Python before transitioning to product management."
+        }
+      ],
+      "education": [
+        {
+          "degree": "M.S. Computer Science",
+          "institution": "Carnegie Mellon University",
+          "year": "2015"
+        }
+      ],
+      "summary": "Senior Product Manager with technical engineering background, deep B2B SaaS expertise, and experience leading PM teams at scale. Expert in product strategy, stakeholder management, and data-driven decision making."
+    },
+    "matchScore": 90,
+    "matchAnalysis": "Excellent match. Olivia covers all requirements and every nice-to-have. Her technical background (former engineer), B2B SaaS leadership, and enterprise PM team management experience make her an outstanding candidate.",
+    "stage": "interview",
+    "createdAt": "2026-01-27T14:00:00Z"
+  }
+]

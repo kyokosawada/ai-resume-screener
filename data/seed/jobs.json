@@ -1,0 +1,77 @@
+[
+  {
+    "id": "job-1",
+    "title": "Senior Frontend Engineer",
+    "department": "Engineering",
+    "description": "We are looking for a Senior Frontend Engineer to join our product team and build the next generation of our web platform. You will work closely with designers and backend engineers to deliver high-quality user experiences. The ideal candidate has deep expertise in React, TypeScript, and modern CSS, with experience building complex, data-driven UIs at scale.",
+    "requirements": [
+      "React",
+      "TypeScript",
+      "Next.js",
+      "CSS/Tailwind",
+      "REST APIs",
+      "Git",
+      "Unit Testing",
+      "Performance Optimization"
+    ],
+    "niceToHaves": [
+      "GraphQL",
+      "Design Systems",
+      "Accessibility (WCAG)",
+      "CI/CD Pipelines",
+      "Figma"
+    ],
+    "status": "open",
+    "createdAt": "2026-01-15T10:00:00Z"
+  },
+  {
+    "id": "job-2",
+    "title": "Backend Engineer",
+    "department": "Engineering",
+    "description": "We are hiring a Backend Engineer to design and build scalable microservices that power our platform. You will own critical systems including our API gateway, data pipeline, and authentication services. The ideal candidate is proficient in Node.js or Python, has experience with cloud infrastructure, and understands distributed systems patterns.",
+    "requirements": [
+      "Node.js",
+      "Python",
+      "PostgreSQL",
+      "REST API Design",
+      "Docker",
+      "AWS or GCP",
+      "SQL",
+      "Microservices Architecture"
+    ],
+    "niceToHaves": [
+      "Kubernetes",
+      "Redis",
+      "Kafka",
+      "Terraform",
+      "gRPC"
+    ],
+    "status": "open",
+    "createdAt": "2026-01-20T14:00:00Z"
+  },
+  {
+    "id": "job-3",
+    "title": "Product Manager",
+    "department": "Product",
+    "description": "We are seeking a Product Manager to lead our core product initiative. You will define product strategy, work with cross-functional teams, and drive feature development from ideation to launch. The ideal candidate has a strong analytical mindset, experience with B2B SaaS products, and excellent communication skills to align stakeholders around a shared vision.",
+    "requirements": [
+      "Product Strategy",
+      "User Research",
+      "Data Analysis",
+      "Agile/Scrum",
+      "Roadmap Planning",
+      "Stakeholder Management",
+      "A/B Testing",
+      "PRD Writing"
+    ],
+    "niceToHaves": [
+      "SQL",
+      "Figma",
+      "Technical Background",
+      "B2B SaaS Experience",
+      "Growth Metrics"
+    ],
+    "status": "open",
+    "createdAt": "2026-01-25T09:00:00Z"
+  }
+]

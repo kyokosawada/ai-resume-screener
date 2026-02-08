@@ -1,0 +1,212 @@
+{
+  "cand-1": [
+    {
+      "question": "Describe a time you had to make a significant frontend architecture decision. What were the trade-offs and how did you evaluate them?",
+      "category": "technical",
+      "reasoning": "Alice led architecture at TechCorp. This probes her decision-making process and ability to evaluate technical trade-offs at a senior level."
+    },
+    {
+      "question": "Walk me through how you would approach migrating a large legacy codebase to a modern framework. What strategy would you use?",
+      "category": "technical",
+      "reasoning": "She migrated jQuery to React — this digs deeper into her migration methodology and lessons learned."
+    },
+    {
+      "question": "How do you measure and improve frontend performance? What metrics do you track and what tools do you use?",
+      "category": "technical",
+      "reasoning": "Performance optimization is a listed skill. This assesses depth of knowledge beyond surface-level techniques."
+    },
+    {
+      "question": "Tell me about a time you had a disagreement with a designer about implementation. How did you resolve it?",
+      "category": "behavioral",
+      "reasoning": "Frontend roles require close designer collaboration. Tests communication and conflict resolution skills."
+    },
+    {
+      "question": "How do you approach building and maintaining a design system that scales across multiple teams?",
+      "category": "technical",
+      "reasoning": "She built a design system used by 12 teams. Probes scalability thinking and cross-team collaboration."
+    },
+    {
+      "question": "Describe a situation where you had to deliver under a tight deadline. How did you prioritize and what trade-offs did you make?",
+      "category": "behavioral",
+      "reasoning": "Assesses how she handles pressure, prioritization, and technical debt trade-offs in real scenarios."
+    },
+    {
+      "question": "What is your approach to ensuring code quality in a fast-moving team? How do you balance speed with maintainability?",
+      "category": "behavioral",
+      "reasoning": "Tests her philosophy on testing, code reviews, and engineering best practices as a senior engineer."
+    },
+    {
+      "question": "I notice you don't list any backend or full-stack experience. How comfortable are you working across the stack when needed?",
+      "category": "gap-probing",
+      "reasoning": "Probes whether her frontend specialization might limit collaboration with backend teams on integrated features."
+    }
+  ],
+  "cand-5": [
+    {
+      "question": "At your staff level, how do you balance hands-on coding with mentoring and architecture responsibilities?",
+      "category": "behavioral",
+      "reasoning": "Staff-level roles require IC and leadership balance. Tests how Elena manages competing demands."
+    },
+    {
+      "question": "Describe your approach to reducing Largest Contentful Paint by 60%. What specific techniques did you apply?",
+      "category": "technical",
+      "reasoning": "Validates the impressive LCP claim with specific details and demonstrates depth of performance knowledge."
+    },
+    {
+      "question": "How did you drive adoption of your design system across 30+ teams? What resistance did you face?",
+      "category": "behavioral",
+      "reasoning": "Probes organizational influence, change management, and cross-team collaboration at scale."
+    },
+    {
+      "question": "What's your approach to evaluating and adopting new frontend technologies? How do you avoid hype-driven development?",
+      "category": "technical",
+      "reasoning": "Staff engineers influence tech choices. Tests her judgment and evaluation framework."
+    },
+    {
+      "question": "Tell me about a time you had to push back on a product requirement for technical reasons. How did you handle it?",
+      "category": "behavioral",
+      "reasoning": "Staff engineers need to influence product decisions. Tests advocacy and communication skills."
+    },
+    {
+      "question": "How would you approach onboarding and ramping up in a new codebase that doesn't use your familiar design system?",
+      "category": "gap-probing",
+      "reasoning": "Coming from a large enterprise, tests adaptability to a potentially smaller, less structured environment."
+    },
+    {
+      "question": "Describe how you would set up monitoring and alerting for frontend performance in production.",
+      "category": "technical",
+      "reasoning": "Probes production readiness thinking and observability practices for frontend systems."
+    },
+    {
+      "question": "What's your experience with real-time data visualization and WebSocket-based updates?",
+      "category": "technical",
+      "reasoning": "Her DataViz Startup experience involved real-time dashboards. Validates depth of this experience."
+    }
+  ],
+  "cand-6": [
+    {
+      "question": "Describe the event-driven architecture you built with Kafka. What challenges did you face with message ordering and exactly-once delivery?",
+      "category": "technical",
+      "reasoning": "Frank lists Kafka experience. This probes depth of understanding of distributed messaging patterns."
+    },
+    {
+      "question": "How do you approach database schema design for a new microservice? Walk me through your process.",
+      "category": "technical",
+      "reasoning": "Tests database design skills and how he thinks about data modeling in a microservices context."
+    },
+    {
+      "question": "Tell me about a production incident you handled. What was the root cause and how did you prevent it from recurring?",
+      "category": "behavioral",
+      "reasoning": "Backend engineers must handle incidents. Tests debugging, communication, and post-mortem practices."
+    },
+    {
+      "question": "How do you decide when to split a monolith into microservices vs. keeping things together?",
+      "category": "technical",
+      "reasoning": "Tests architectural judgment and understanding of microservices trade-offs."
+    },
+    {
+      "question": "Describe your approach to API versioning and backward compatibility. How do you handle breaking changes?",
+      "category": "technical",
+      "reasoning": "API design is a core requirement. Tests his approach to evolving APIs without disrupting consumers."
+    },
+    {
+      "question": "Tell me about a time you had to collaborate closely with frontend engineers. How did you ensure good API contracts?",
+      "category": "behavioral",
+      "reasoning": "Tests cross-team collaboration skills and communication with frontend consumers."
+    },
+    {
+      "question": "Your experience is primarily with AWS. How quickly could you adapt to working with GCP or Azure services?",
+      "category": "gap-probing",
+      "reasoning": "The role mentions AWS or GCP. Probes cloud platform flexibility and transferable knowledge."
+    },
+    {
+      "question": "How do you approach load testing and capacity planning for services handling 10K+ requests per second?",
+      "category": "technical",
+      "reasoning": "Validates his high-throughput claims and tests production readiness practices."
+    }
+  ],
+  "cand-9": [
+    {
+      "question": "Walk me through the architecture of your payment processing microservices. How did you ensure reliability for financial transactions?",
+      "category": "technical",
+      "reasoning": "Payment systems require high reliability. Tests depth of distributed systems knowledge."
+    },
+    {
+      "question": "How did you implement the gRPC service mesh? What benefits did it provide over REST for your use case?",
+      "category": "technical",
+      "reasoning": "gRPC is a nice-to-have. Probes depth of understanding and practical implementation experience."
+    },
+    {
+      "question": "Describe a situation where you had to optimize a slow database query. What tools and techniques did you use?",
+      "category": "technical",
+      "reasoning": "PostgreSQL expertise is core. Tests practical database optimization skills."
+    },
+    {
+      "question": "Tell me about a time you mentored a junior engineer. How did you approach it?",
+      "category": "behavioral",
+      "reasoning": "Senior engineer role implies mentorship. Tests leadership and teaching abilities."
+    },
+    {
+      "question": "Your resume focuses on Node.js. How comfortable are you with Python, and can you describe any Python projects you have worked on?",
+      "category": "gap-probing",
+      "reasoning": "Python is a core requirement but missing from her profile. Probes willingness and ability to work with Python."
+    },
+    {
+      "question": "How do you approach security in backend services, particularly for handling sensitive payment data?",
+      "category": "technical",
+      "reasoning": "Payment systems require strong security practices. Tests awareness of encryption, PCI compliance, etc."
+    },
+    {
+      "question": "Describe your experience with event-driven workflows using AWS SQS. How did you handle failure scenarios?",
+      "category": "technical",
+      "reasoning": "Tests depth of distributed systems pattern knowledge including dead letter queues, retries, idempotency."
+    },
+    {
+      "question": "Tell me about a project where requirements changed significantly mid-development. How did you adapt?",
+      "category": "behavioral",
+      "reasoning": "Tests adaptability and ability to manage changing priorities in a fast-moving environment."
+    }
+  ],
+  "cand-11": [
+    {
+      "question": "How did you drive the 30% increase in user retention? Walk me through your hypothesis, testing, and iteration process.",
+      "category": "technical",
+      "reasoning": "Validates the impressive metric and tests depth of product thinking and experimentation methodology."
+    },
+    {
+      "question": "Describe your framework for prioritizing features on a product roadmap. How do you balance stakeholder requests with user needs?",
+      "category": "technical",
+      "reasoning": "Roadmap planning is core. Tests structured prioritization thinking."
+    },
+    {
+      "question": "Tell me about a time you had to say no to a senior stakeholder's feature request. How did you handle it?",
+      "category": "behavioral",
+      "reasoning": "Stakeholder management is critical. Tests influence and communication under pressure."
+    },
+    {
+      "question": "How do you translate user research insights into actionable product requirements? Give me a specific example.",
+      "category": "technical",
+      "reasoning": "User research to PRD pipeline is fundamental. Tests end-to-end product thinking."
+    },
+    {
+      "question": "Describe your approach to setting success metrics for a new feature launch. What KPIs do you track?",
+      "category": "technical",
+      "reasoning": "Data analysis and A/B testing are core skills. Tests metrics-driven product management."
+    },
+    {
+      "question": "Tell me about a product launch that didn't go as planned. What did you learn?",
+      "category": "behavioral",
+      "reasoning": "Tests resilience, learning mindset, and ability to handle setbacks constructively."
+    },
+    {
+      "question": "You have strong B2B SaaS experience. How would you approach a technical audience of developers as end users?",
+      "category": "gap-probing",
+      "reasoning": "Tests adaptability to different user personas and whether she can bridge business and technical audiences."
+    },
+    {
+      "question": "How do you work with engineering teams to estimate effort and plan sprints? What's your approach to handling tech debt?",
+      "category": "behavioral",
+      "reasoning": "Agile/Scrum is core. Tests practical collaboration with engineering and understanding of technical constraints."
+    }
+  ]
+}
