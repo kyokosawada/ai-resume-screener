@@ -9,7 +9,8 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { Upload } from "lucide-react";
+import { Upload, Download } from "lucide-react";
+import { exportCandidatesCSV } from "@/lib/export";
 
 export default function JobDetailPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = use(params);
@@ -33,6 +34,15 @@ export default function JobDetailPage({ params }: { params: Promise<{ id: string
           <Badge variant={job.status === "open" ? "default" : "secondary"}>
             {job.status}
           </Badge>
+          {candidates.length > 0 && (
+            <Button
+              variant="outline"
+              onClick={() => exportCandidatesCSV(candidates, job.title)}
+            >
+              <Download className="h-4 w-4 mr-2" />
+              Export CSV
+            </Button>
+          )}
           <Button asChild>
             <Link href={`/jobs/${job.id}/upload`}>
               <Upload className="h-4 w-4 mr-2" />

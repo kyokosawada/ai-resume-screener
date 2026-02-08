@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Briefcase, LayoutDashboard, GitCompareArrows } from "lucide-react";
+import { ThemeToggle } from "@/components/theme-toggle";
 import { cn } from "@/lib/utils";
 
 const navLinks = [
@@ -21,7 +22,7 @@ export function Navbar() {
           <Briefcase className="h-5 w-5" />
           <span>AI Resume Screener</span>
         </Link>
-        <nav className="flex items-center gap-1">
+        <nav className="flex items-center gap-1 flex-1">
           {navLinks.map(({ href, label, icon: Icon }) => (
             <Link
               key={href}
@@ -38,6 +39,7 @@ export function Navbar() {
             </Link>
           ))}
         </nav>
+        <ThemeToggle />
       </div>
     </header>
   );
